@@ -734,7 +734,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-11-28",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -764,7 +764,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-11-28",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -824,7 +824,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393557043380",
     "is_remote": false,
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-11-28",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -887,7 +887,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-11-28",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -2407,7 +2407,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-11-28T23:54:53.675044Z",
     "company": "Caterpillar",
     "company_slug": "caterpillar",
     "date_posted": "2026-11-27",
@@ -2432,10 +2432,10 @@
       "Bangalore, Karnataka",
       "Thiruvallur, Tamil Nadu"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Students & Graduates Intern",
     "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chennai-Tamil-Nadu/Students---Graduates-Intern_R0000400270"
   },

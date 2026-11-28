@@ -31,13 +31,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Marvell | workday | ✅ OK | 2026-11-28 | 5 |
 | Mastercard | workday | ✅ OK | 2026-11-28 | 0 |
 | Micron | workday | ✅ OK | 2026-11-28 | 0 |
-| Microsoft | eightfold | ✅ OK | 2026-11-27 | 3 |
+| Microsoft | eightfold | ✅ OK | 2026-11-28 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-11-28 | 0 |
 | Nvidia | workday | ✅ OK | 2026-11-28 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-11-28 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-11-28 | 0 |
 | Quadeye | custom | ✅ OK | 2026-11-28 | 0 |
-| Qualcomm | eightfold | ✅ OK | 2026-11-27 | 1 |
+| Qualcomm | eightfold | ✅ OK | 2026-11-28 | 1 |
 | Rippling | custom | ✅ OK | 2026-11-28 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-11-28 | 4 |
 | Salesforce | workday | ✅ OK | 2026-11-28 | 0 |
@@ -64,7 +64,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Bosch | smartrecruiters | ✅ OK | 2026-11-28 | 0 |
 | Broadcom | workday | ✅ OK | 2026-11-28 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-11-28 | 0 |
-| Caterpillar | workday | ✅ OK | 2026-11-28 | 1 |
+| Caterpillar | workday | ✅ OK | 2026-11-28 | 0 |
 | Ciena | workday | ✅ OK | 2026-11-28 | 0 |
 | Cigna | workday | ✅ OK | 2026-11-28 | 0 |
 | Citi | eightfold | ✅ OK | 2026-11-28 | 0 |
