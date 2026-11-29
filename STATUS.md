@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-11-29 (IST)
+**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-11-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -117,7 +117,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Navan | greenhouse | ✅ OK | 2026-11-29 | 0 |
 | New Relic | greenhouse | ✅ OK | 2026-11-29 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-11-29 | 0 |
-| Northern Trust | workday | ✅ OK | 2026-11-29 | 0 |
+| Northern Trust | workday | 🔍 verifying a drop in postings | 2026-11-29 | 0 |
 | Notion | ashby | ✅ OK | 2026-11-29 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-11-29 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-11-29 | 0 |
@@ -134,7 +134,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Razorpay | greenhouse | ✅ OK | 2026-11-29 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-11-29 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2026-11-29 | 0 |
-| S&P Global | workday | ✅ OK | 2026-11-29 | 2 |
+| S&P Global | workday | ✅ OK | 2026-11-29 | 4 |
 | Sabre | workday | ✅ OK | 2026-11-29 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-11-29 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-11-29 | 0 |

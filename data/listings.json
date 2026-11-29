@@ -1445,7 +1445,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -6224,6 +6224,50 @@
     "status": "closed",
     "title": "Apprentice, Channels Client On-boarding Specialist",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Hyderabad-Telangana/Apprentice--Channels-Client-On-boarding-Specialist_332203-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "332665-1",
+    "first_seen": "2026-11-29T22:43:02.074527Z",
+    "id": "workday:sp-global:332665-1",
+    "is_remote": false,
+    "last_seen": "2026-11-29",
+    "locations": [
+      "Mumbai, Maharastra"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Index Management - Summer Intern",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mumbai-Maharastra/Index-Management---Summer-Intern_332665-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "332682-1",
+    "first_seen": "2026-11-29T22:43:02.074527Z",
+    "id": "workday:sp-global:332682-1",
+    "is_remote": false,
+    "last_seen": "2026-11-29",
+    "locations": [
+      "Mumbai, Maharastra"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Index Design Intern",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mumbai-Maharastra/Index-Design-Intern_332682-1"
   },
   {
     "category": "other",
