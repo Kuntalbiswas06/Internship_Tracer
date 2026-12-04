@@ -1424,7 +1424,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-04T19:11:46.332635Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-02",
@@ -1445,10 +1445,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016056"
   },
@@ -5953,7 +5953,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "locations": [
       "Hyderabad"
     ],
@@ -5983,7 +5983,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "locations": [
       "Hyderabad"
     ],
@@ -6013,7 +6013,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "locations": [
       "Hyderabad"
     ],
@@ -6043,7 +6043,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "locations": [
       "Hyderabad"
     ],
@@ -6073,7 +6073,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "locations": [
       "Hyderabad"
     ],
@@ -6134,7 +6134,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "locations": [
       "India, Bengaluru"
     ],
