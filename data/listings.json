@@ -98,7 +98,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109375266236572358",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India"
@@ -121,7 +121,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109976286780105414",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India",
@@ -211,7 +211,7 @@
     "first_seen": "2026-11-05T06:40:40.713522Z",
     "id": "custom:juspay:B-I01",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore"
     ],
@@ -233,7 +233,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE02",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore"
     ],
@@ -255,7 +255,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE04",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Mumbai"
     ],
@@ -277,7 +277,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PDE01",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore"
     ],
@@ -299,7 +299,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PSE02",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore"
     ],
@@ -321,7 +321,7 @@
     "first_seen": "2026-11-17T13:20:43.066677Z",
     "id": "custom:juspay:QE05",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore"
     ],
@@ -1118,7 +1118,7 @@
     "first_seen": "2026-11-04T07:40:46.618761Z",
     "id": "greenhouse:rubrik:8345283",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore"
     ],
@@ -1140,7 +1140,7 @@
     "first_seen": "2026-11-26T10:43:58.199544Z",
     "id": "greenhouse:rubrik:8413157",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore"
     ],
@@ -1329,7 +1329,7 @@
     "first_seen": "2026-11-24T15:20:35.693787Z",
     "id": "lever:paytm:c8886602-f1b7-4c08-b181-f4d36b2d0e80",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Noida, Uttar Pradesh"
     ],
@@ -1583,7 +1583,7 @@
     "first_seen": "2026-12-01T23:41:20.431314Z",
     "id": "oracle_hcm:american-express:26017105",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1605,7 +1605,7 @@
     "first_seen": "2026-12-01T23:41:20.431314Z",
     "id": "oracle_hcm:american-express:26017107",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1627,7 +1627,7 @@
     "first_seen": "2026-11-30T14:33:31.141712Z",
     "id": "oracle_hcm:american-express:26017162",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1649,7 +1649,7 @@
     "first_seen": "2026-12-01T23:41:20.431314Z",
     "id": "oracle_hcm:american-express:26017219",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1671,7 +1671,7 @@
     "first_seen": "2026-12-03T19:55:32.524026Z",
     "id": "oracle_hcm:american-express:26017421",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1693,7 +1693,7 @@
     "first_seen": "2026-12-03T19:55:32.524026Z",
     "id": "oracle_hcm:american-express:26017437",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1790,7 +1790,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "phenom:adobe:R173016",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
@@ -5953,7 +5953,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Hyderabad"
     ],
@@ -5983,7 +5983,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Hyderabad"
     ],
@@ -6013,7 +6013,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Hyderabad"
     ],
@@ -6043,7 +6043,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Hyderabad"
     ],
@@ -6073,7 +6073,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Hyderabad"
     ],
@@ -6134,7 +6134,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "India, Bengaluru"
     ],
@@ -6720,6 +6720,52 @@
     "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Intern_R578197"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Target",
+    "company_slug": "target",
+    "date_posted": "2026-12-07",
+    "enrichment": null,
+    "external_id": "R0000483032-1",
+    "first_seen": "2026-12-09T02:03:32.133502Z",
+    "id": "workday:target:R0000483032-1",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+      "Bangalore,India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice - Technology",
+    "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Target",
+    "company_slug": "target",
+    "date_posted": "2026-12-07",
+    "enrichment": null,
+    "external_id": "R0000483035",
+    "first_seen": "2026-12-09T02:03:32.133502Z",
+    "id": "workday:target:R0000483035",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+      "Bangalore,India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice - Retail Ops",
+    "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035"
+  },
+  {
     "category": "other",
     "closed_at": "2026-11-27T02:28:04.332538Z",
     "company": "TransUnion",
@@ -7195,8 +7241,74 @@
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103864"
   },
   {
-    "category": "swe",
+    "category": "other",
     "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR103892",
+    "first_seen": "2026-12-09T02:03:32.133502Z",
+    "id": "workday:zebra-technologies:JR103892",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "Pune, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern II-1",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-1_JR103892"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR103893",
+    "first_seen": "2026-12-09T02:03:32.133502Z",
+    "id": "workday:zebra-technologies:JR103893",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "Pune, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern II",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-6_JR103893"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR103894",
+    "first_seen": "2026-12-09T02:03:32.133502Z",
+    "id": "workday:zebra-technologies:JR103894",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "Pune, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern II",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II_JR103894"
+  },
+  {
+    "category": "swe",
+    "closed_at": "2026-12-09T02:03:32.133502Z",
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -7209,16 +7321,16 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104100-1"
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-09T02:03:32.133502Z",
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -7231,11 +7343,33 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
+    "notified": false,
+    "source": "workday",
+    "status": "closed",
+    "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104101"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR104331",
+    "first_seen": "2026-12-09T02:03:32.133502Z",
+    "id": "workday:zebra-technologies:JR104331",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
     "notified": false,
     "source": "workday",
     "status": "open",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104101"
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331"
   }
 ]
