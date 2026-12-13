@@ -1,5 +1,5 @@
 <!-- LISTINGS:START -->
-**79 open internships** across 25 companies · Last updated: 2026-12-13 (IST)
+**78 open internships** across 25 companies · Last updated: 2026-12-13 (IST)
 
 ### Software Engineering (24)
 
@@ -74,7 +74,7 @@
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 27d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 38d |
 
-### Other (36)
+### Other (35)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -86,7 +86,6 @@
 | Zebra Technologies<br><sub>Big Tech</sub> | Intern II-1 | Pune, India | — | — | — | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-1_JR103892) | 4d |
 | Microsoft<br><sub>Big Tech</sub> | AV Producer INTERN | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114754) | 5d |
 | Target<br><sub>Consumer</sub> | Apprentice - Retail Ops | L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India | — | — | — | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035) | 6d |
-| American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017437) | 10d |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns | Pune - Business Bay | — | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns_R0455625) | 13d |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Mumbai, Nirlon Knowledge Park | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0456849) | 13d |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Mumbai, Nirlon Knowledge Park | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457628) | 13d |
