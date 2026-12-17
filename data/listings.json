@@ -1276,7 +1276,7 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "greenhouse",
     "status": "open",
@@ -2709,6 +2709,28 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Analog Devices",
+    "company_slug": "analog-devices",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R269128",
+    "first_seen": "2026-12-17T15:43:51.738127Z",
+    "id": "workday:analog-devices:R269128",
+    "is_remote": false,
+    "last_seen": "2026-12-17",
+    "locations": [
+      "India, Bangalore, Nova"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Design Evaluation Intern",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-27T02:28:04.332538Z",
     "company": "Baxter",
     "company_slug": "baxter",
@@ -2736,6 +2758,28 @@
     "status": "closed",
     "title": "Apprentice",
     "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice_JR-213466"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Cadence",
+    "company_slug": "cadence",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R56629",
+    "first_seen": "2026-12-17T15:43:51.738127Z",
+    "id": "workday:cadence:R56629",
+    "is_remote": false,
+    "last_seen": "2026-12-17",
+    "locations": [
+      "BANGALORE"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern-CST",
+    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629"
   },
   {
     "category": "swe",
@@ -6856,7 +6900,7 @@
     "locations": [
       "Mumbai, Maharastra"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6878,7 +6922,7 @@
     "locations": [
       "Mumbai, Maharastra"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6968,7 +7012,7 @@
     "locations": [
       "Gurugram, Haryana"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -6990,7 +7034,7 @@
     "locations": [
       "Ahmedabad, Gujarat"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
