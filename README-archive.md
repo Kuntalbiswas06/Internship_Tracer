@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**194 closed** · Last updated: 2026-12-17 (IST)
+**195 closed** · Last updated: 2026-12-17 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Microsoft<br><sub>Big Tech</sub> | Security Research INTERN<br><sub>🎓 Bachelor's Degree in Statistics, Mathematics, Computer Scie…</sub> | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557043380) | 2026-10-23 | 2026-12-17 |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017698) | 2026-12-09 | 2026-12-17 |
 | Ixigo<br><sub>Startup</sub> | Product Intern | Gurugram, , India | — | — | — | [Apply](https://jobs.smartrecruiters.com/ixigo/744000166162589) | 2026-12-09 | 2026-12-16 |
 | Zebra Technologies<br><sub>Big Tech</sub> | Intern II-1 | Pune, India | — | — | — | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-1_JR103892) | 2026-12-09 | 2026-12-14 |
