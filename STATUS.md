@@ -6,8 +6,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1 run: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 5 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| AMD | custom | ⚠️ failing for 2 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 6 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 1 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
@@ -61,7 +61,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Amazon | custom | ✅ OK | 2026-12-17 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-17 | 2 |
 | Apple | custom | ✅ OK | 2026-12-17 | 0 |
-| Atlassian | custom | 🔍 verifying a drop in postings | 2026-12-17 | 0 |
+| Atlassian | custom | ✅ OK | 2026-12-17 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-17 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-17 | 0 |
 | Cohesity | workday | ✅ OK | 2026-12-17 | 0 |
@@ -102,7 +102,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Coinbase | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Commvault | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Contentstack | greenhouse | ✅ OK | 2026-12-17 | 0 |
-| Coursera | greenhouse | ✅ OK | 2026-12-17 | 0 |
+| Coursera | greenhouse | 🔍 verifying a drop in postings | 2026-12-17 | 0 |
 | CRED | lever | ✅ OK | 2026-12-17 | 0 |
 | Cummins | oracle_hcm | ✅ OK | 2026-12-17 | 0 |
 | Datadog | greenhouse | ✅ OK | 2026-12-17 | 0 |
