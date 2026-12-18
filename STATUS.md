@@ -2,13 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 105 OK · 3 failing · 54 blocked by site protection · 12 not tracked · Last updated: 2026-12-18 (IST)
+**162 companies tracked** · 106 OK · 2 failing · 54 blocked by site protection · 12 not tracked · Last updated: 2026-12-19 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 5 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| American Express | oracle_hcm | ⚠️ failing for 1 run: ReadTimeout: | 2026-12-18 | 2 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 9 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| AMD | custom | ⚠️ failing for 6 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 10 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 1 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
@@ -66,6 +65,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Adobe | phenom | ✅ OK | 2026-12-18 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-18 | 1 |
+| American Express | oracle_hcm | ✅ OK | 2026-12-18 | 3 |
 | Apple | custom | ✅ OK | 2026-12-18 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-18 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-18 | 0 |
@@ -81,7 +81,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | PayPal | eightfold | ✅ OK | 2026-12-18 | 1 |
 | Quadeye | custom | ✅ OK | 2026-12-18 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2026-12-18 | 2 |
-| Rubrik | greenhouse | ✅ OK | 2026-12-18 | 1 |
+| Rubrik | greenhouse | ✅ OK | 2026-12-18 | 2 |
 | Salesforce | workday | ✅ OK | 2026-12-18 | 0 |
 | ServiceNow | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
 | Snowflake | ashby | ✅ OK | 2026-12-18 | 0 |
