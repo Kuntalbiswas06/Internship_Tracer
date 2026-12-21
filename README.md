@@ -1,5 +1,5 @@
 <!-- LISTINGS:START -->
-**88 open internships** across 30 companies · Last updated: 2026-12-21 (IST)
+**90 open internships** across 31 companies · Last updated: 2026-12-21 (IST)
 
 ### Software Engineering (25)
 
@@ -31,10 +31,11 @@
 | Rubrik<br><sub>Big Tech</sub> | Software Engineer (CPD) - Winter Intern<br><sub>🎓 Bachelor’s or Master’s degree, preferably in Computer Scien…</sub> | Bangalore | Winter | 2027 | — | [Apply](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | 106d |
 | NXP<br><sub>Semiconductor</sub> | Technical Internship (2026) | Noida; Bangalore | 2026 | — | — | [Apply](https://nxp.wd3.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538) | 494d |
 
-### Data & ML (11)
+### Data & ML (12)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Motorola Solutions<br><sub>Big Tech</sub> | AI Native Experience Design Intern | Bangalore, India (ZIN114) | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679) | 0d |
 | Google<br><sub>Big Tech</sub> | Research Scientist PhD Intern, Summer 2027 | Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/116926126638408390) | 3d |
 | PayPal<br><sub>Fintech</sub> | Data Science Intern | Chennai, Tamil Nadu, India | — | — | — | [Apply](https://paypal.eightfold.ai/careers/job/274924005687) | 6d |
 | Philips<br><sub>Industrial</sub> | AI Engineer Intern | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/AI-Engineer-Intern_592420) | 6d |
@@ -80,10 +81,11 @@
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 35d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 46d |
 
-### Other (39)
+### Other (40)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Motorola Solutions<br><sub>Big Tech</sub> | Industrial Design Intern | Bangalore, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | 0d |
 | Paytm<br><sub>Fintech</sub> | Intern - Admin team | Noida, Uttar Pradesh | — | — | — | [Apply](https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc) | 0d |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017421) | 3d |
 | Paytm<br><sub>Fintech</sub> | Intern - Business Growth(Broking) - Paytm Money | Mumbai, Maharashtra; Bangalore, Karnataka | — | — | — | [Apply](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) | 3d |

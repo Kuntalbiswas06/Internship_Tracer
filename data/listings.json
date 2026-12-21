@@ -193,7 +193,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "custom",
     "status": "open",
@@ -1487,7 +1487,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1509,7 +1509,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -6328,7 +6328,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad"
     ],
@@ -6358,7 +6358,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad"
     ],
@@ -6388,7 +6388,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad"
     ],
@@ -6418,7 +6418,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad"
     ],
@@ -6448,7 +6448,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad"
     ],
@@ -6489,6 +6489,50 @@
     "status": "closed",
     "title": "Intern",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Motorola Solutions",
+    "company_slug": "motorola-solutions",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R71591",
+    "first_seen": "2026-12-21T18:15:07.153506Z",
+    "id": "workday:motorola-solutions:R71591",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "Bangalore, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Industrial Design Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591"
+  },
+  {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Motorola Solutions",
+    "company_slug": "motorola-solutions",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R71679",
+    "first_seen": "2026-12-21T18:15:07.153506Z",
+    "id": "workday:motorola-solutions:R71679",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "Bangalore, India (ZIN114)"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "AI Native Experience Design Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
   },
   {
     "category": "data_ml",
