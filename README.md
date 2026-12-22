@@ -1,5 +1,5 @@
 <!-- LISTINGS:START -->
-**89 open internships** across 31 companies · Last updated: 2026-12-22 (IST)
+**83 open internships** across 30 companies · Last updated: 2026-12-22 (IST)
 
 ### Software Engineering (24)
 
@@ -62,12 +62,11 @@
 | Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_HW<br><sub>🎓 Masters, Bachelors: Electrical Engineering , VLSI , Embedde…</sub> | Bangalore, India; Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719784824) | 104d |
 | Google<br><sub>Big Tech</sub> | Silicon Engineering Intern, PhD, Summer 2027 | Bengaluru, Karnataka, India; Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/109375266236572358) | 106d |
 
-### Product (5)
+### Product (4)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | PhonePe<br><sub>Fintech</sub> | Product Design Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812) | 5d |
-| Paytm<br><sub>Fintech</sub> | Product Design Intern - Growth & Communication | Noida, Uttar Pradesh | — | — | — | [Apply](https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7) | 13d |
 | Rubrik<br><sub>Big Tech</sub> | Product Management Intern<br><sub>🎓 MBA/management program</sub> | Bangalore | — | 2027 | 2 mo | [Apply](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) | 48d |
 | Juspay<br><sub>Fintech</sub> | Product Designer Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=PDE01) | 54d |
 | Microsoft<br><sub>Big Tech</sub> | Product Management INTERN<br><sub>🎓 Master of Business Administration (MBA)</sub> | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556978896) | 119d |
@@ -80,12 +79,11 @@
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 36d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 47d |
 
-### Other (40)
+### Other (35)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | Motorola Solutions<br><sub>Big Tech</sub> | Industrial Design Intern | Bangalore, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | 1d |
-| Paytm<br><sub>Fintech</sub> | Intern - Admin team | Noida, Uttar Pradesh | — | — | — | [Apply](https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc) | 1d |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017421) | 4d |
 | Paytm<br><sub>Fintech</sub> | Intern - Business Growth(Broking) - Paytm Money | Mumbai, Maharashtra; Bangalore, Karnataka | — | — | — | [Apply](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) | 4d |
 | Analog Devices<br><sub>Semiconductor</sub> | Design Evaluation Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128) | 5d |
@@ -104,10 +102,7 @@
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Mumbai, Nirlon Knowledge Park | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457631) | 22d |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Mumbai, Nirlon Knowledge Park | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457633) | 22d |
 | GE HealthCare<br><sub>Industrial</sub> | Intern | IND19-01-Bengaluru-EPIP 122 (Phase II) | — | — | — | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Intern_R4049904-2) | 22d |
-| S&P Global<br><sub>Finance</sub> | Index Design Intern | Mumbai, Maharastra | — | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mumbai-Maharastra/Index-Design-Intern_332682-1) | 22d |
-| S&P Global<br><sub>Finance</sub> | Index Management - Summer Intern | Mumbai, Maharastra | — | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mumbai-Maharastra/Index-Management---Summer-Intern_332665-1) | 22d |
 | Deutsche Bank<br><sub>Bank</sub> | BITS Interns Jan - June 2027 | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITS-Interns-Jan---June-2027_R0455693) | 24d |
-| S&P Global<br><sub>Finance</sub> | Apprentice, Capital Markets Client Support | Ahmedabad, Gujarat | — | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Capital-Markets-Client-Support_333054-1) | 24d |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan - June 2027 | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan---June-2027_R0456805) | 25d |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan--June-2027_R0456670) | 25d |
 | GE Vernova<br><sub>Industrial</sub> | Intern | Hyderabad | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Intern_R5058608-1) | 25d |
@@ -118,7 +113,6 @@
 | GE Vernova<br><sub>Industrial</sub> | Intern-1 | Hyderabad | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Intern-1_R5057073-1) | 26d |
 | GE Vernova<br><sub>Industrial</sub> | Power Systems Intern | Hyderabad; Bengaluru | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Power-Systems-Intern_R5049954-1) | 27d |
 | LSEG<br><sub>Finance</sub> | Intern, Accounts Receivables<br><sub>🎓 Accounting, Finance, or a related field</sub> | Colombo, Sri Lanka; IND-Bangalore-A, RMZ Infinity | — | — | — | [Apply](https://lseg.wd3.myworkdayjobs.com/Careers/job/Colombo-Sri-Lanka/Intern--Accounts-Receivables_R0125102) | 33d |
-| S&P Global<br><sub>Finance</sub> | Apprentice, Client Support | Gurugram, Haryana | — | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Client-Support_332888-1) | 35d |
 | GE Vernova<br><sub>Industrial</sub> | DT Intern | Chennai | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/DT-Intern_R5027950-2) | 47d |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2) | 47d |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | External Intern<br><sub>🎓 College/University Graduate</sub> | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215487-1) | 47d |
