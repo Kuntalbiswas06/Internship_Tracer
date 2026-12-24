@@ -54,7 +54,7 @@
     "first_seen": "2026-12-15T08:29:54.946843Z",
     "id": "custom:amazon:10627610",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Mumbai, Maharashtra, India"
     ],
@@ -120,7 +120,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109375266236572358",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India"
@@ -143,7 +143,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109976286780105414",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India",
@@ -167,7 +167,7 @@
     "first_seen": "2026-12-18T15:25:49.972248Z",
     "id": "custom:google:116926126638408390",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Hyderabad, Telangana, India"
     ],
@@ -277,7 +277,7 @@
     "first_seen": "2026-12-23T14:16:51.553470Z",
     "id": "custom:juspay:AA01",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore"
     ],
@@ -299,7 +299,7 @@
     "first_seen": "2026-11-05T06:40:40.713522Z",
     "id": "custom:juspay:B-I01",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore"
     ],
@@ -321,7 +321,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE02",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore"
     ],
@@ -343,7 +343,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE04",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Mumbai"
     ],
@@ -365,7 +365,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PDE01",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore"
     ],
@@ -387,7 +387,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PSE02",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore"
     ],
@@ -409,7 +409,7 @@
     "first_seen": "2026-11-17T13:20:43.066677Z",
     "id": "custom:juspay:QE05",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore"
     ],
@@ -431,7 +431,7 @@
     "first_seen": "2026-12-10T20:58:56.721859Z",
     "id": "custom:quadeye:10",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Gurgaon"
     ],
@@ -453,7 +453,7 @@
     "first_seen": "2026-12-10T20:58:56.721859Z",
     "id": "custom:quadeye:12",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Gurgaon"
     ],
@@ -1033,7 +1033,7 @@
     "first_seen": "2026-12-16T03:53:28.956708Z",
     "id": "eightfold:paypal:274924005687",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Chennai, Tamil Nadu, India"
     ],
@@ -1055,7 +1055,7 @@
     "first_seen": "2026-12-22T14:55:13.299520Z",
     "id": "eightfold:paypal:274924182109",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore, Karnataka, India"
     ],
@@ -1077,7 +1077,7 @@
     "first_seen": "2026-12-22T14:55:13.299520Z",
     "id": "eightfold:paypal:274924213809",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore, Karnataka, India",
       "Chennai, Tamil Nadu, India"
@@ -1277,7 +1277,7 @@
     "first_seen": "2026-11-03T04:40:40.226192Z",
     "id": "greenhouse:rubrik:8166537",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore"
     ],
@@ -1339,7 +1339,7 @@
     "first_seen": "2026-11-04T07:40:46.618761Z",
     "id": "greenhouse:rubrik:8345283",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore"
     ],
@@ -1616,7 +1616,7 @@
     "first_seen": "2026-12-18T08:51:58.915109Z",
     "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Mumbai, Maharashtra",
       "Bangalore, Karnataka"
@@ -1915,7 +1915,7 @@
     "first_seen": "2026-11-30T14:33:31.141712Z",
     "id": "oracle_hcm:american-express:26017162",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -2025,7 +2025,7 @@
     "first_seen": "2026-12-23T14:16:51.553470Z",
     "id": "oracle_hcm:american-express:26018265",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -2122,7 +2122,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "phenom:adobe:R173016",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
@@ -2201,7 +2201,7 @@
   },
   {
     "category": "product",
-    "closed_at": null,
+    "closed_at": "2026-12-24T00:09:05.195599Z",
     "company": "PhonePe",
     "company_slug": "phonepe",
     "date_posted": "2026-12-17",
@@ -2214,16 +2214,16 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "smartrecruiters",
-    "status": "open",
+    "status": "closed",
     "title": "Product Design Intern",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-24T00:09:05.195599Z",
     "company": "PhonePe",
     "company_slug": "phonepe",
     "date_posted": "2026-12-17",
@@ -2236,10 +2236,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "smartrecruiters",
-    "status": "open",
+    "status": "closed",
     "title": "Visual Design Intern",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818"
   },
@@ -6686,7 +6686,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "India, Bengaluru"
     ],
@@ -7063,7 +7063,7 @@
     "first_seen": "2026-12-22T14:55:13.299520Z",
     "id": "workday:salesforce:JR369932",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "India - Bangalore"
     ],
@@ -8055,5 +8055,27 @@
     "status": "closed",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR104436",
+    "first_seen": "2026-12-24T00:09:05.195599Z",
+    "id": "workday:zebra-technologies:JR104436",
+    "is_remote": false,
+    "last_seen": "2026-12-24",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Intern_JR104436"
   }
 ]
