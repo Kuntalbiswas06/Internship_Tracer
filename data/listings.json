@@ -788,7 +788,7 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -810,7 +810,7 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -866,7 +866,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -896,7 +896,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -978,7 +978,7 @@
     "first_seen": "2026-12-10T20:58:56.721859Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -1108,7 +1108,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -1139,7 +1139,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
@@ -6656,7 +6656,7 @@
     "first_seen": "2026-12-21T18:15:07.153506Z",
     "id": "workday:motorola-solutions:R71591",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore, India"
     ],
@@ -6678,7 +6678,7 @@
     "first_seen": "2026-12-21T18:15:07.153506Z",
     "id": "workday:motorola-solutions:R71679",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore, India (ZIN114)"
     ],
