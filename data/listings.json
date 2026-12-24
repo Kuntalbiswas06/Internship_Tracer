@@ -775,7 +775,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-24T19:53:24.302776Z",
     "company": "Eaton",
     "company_slug": "eaton",
     "date_posted": "2026-11-26",
@@ -788,16 +788,16 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice. IT. Development Program",
     "url": "https://eaton.eightfold.ai/careers/job/687240496341"
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-24T19:53:24.302776Z",
     "company": "Eaton",
     "company_slug": "eaton",
     "date_posted": "2026-11-26",
@@ -810,10 +810,10 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice. IT. Development Program",
     "url": "https://eaton.eightfold.ai/careers/job/687240496622"
   },
@@ -4805,7 +4805,7 @@
   },
   {
     "category": "hardware",
-    "closed_at": null,
+    "closed_at": "2026-12-24T19:53:24.302776Z",
     "company": "Cisco",
     "company_slug": "cisco",
     "date_posted": "2026-12-10",
@@ -4819,10 +4819,10 @@
       "Bangalore, India",
       "Pune, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "ASIC Engineer - Spring Internship hiring.",
     "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1"
   },
@@ -5935,7 +5935,7 @@
     "first_seen": "2026-12-23T06:36:49.181174Z",
     "id": "workday:guidewire:15569",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "India - Bangalore"
     ],
@@ -6438,7 +6438,7 @@
     "closed_at": null,
     "company": "LSEG",
     "company_slug": "lseg",
-    "date_posted": "2026-11-19",
+    "date_posted": "2026-12-21",
     "enrichment": {
       "degree": "Accounting, Finance, or a related field",
       "duration_months": null,
@@ -6452,12 +6452,12 @@
     "first_seen": "2026-11-19T07:31:01.063123Z",
     "id": "workday:lseg:R0125102",
     "is_remote": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-24",
     "locations": [
       "Colombo, Sri Lanka",
       "IND-Bangalore-A, RMZ Infinity"
     ],
-    "missed_runs": 2,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -6682,7 +6682,7 @@
     "locations": [
       "Bangalore, India (ZIN114)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
