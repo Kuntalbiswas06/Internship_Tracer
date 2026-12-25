@@ -1,5 +1,5 @@
 <!-- LISTINGS:START -->
-**84 open internships** across 31 companies · Last updated: 2026-12-25 (IST)
+**85 open internships** across 31 companies · Last updated: 2026-12-25 (IST)
 
 ### Software Engineering (25)
 
@@ -81,10 +81,11 @@
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 39d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 50d |
 
-### Other (34)
+### Other (35)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| HP<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1) | 0d |
 | Zebra Technologies<br><sub>Big Tech</sub> | Intern | Bengaluru, India | — | — | — | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Intern_JR104436) | 1d |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26018265) | 2d |
 | Juspay<br><sub>Fintech</sub> | AML Associate Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=AA01) | 2d |

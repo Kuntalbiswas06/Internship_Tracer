@@ -5972,12 +5972,34 @@
       "Pune, Maharashtra, India",
       "Gurugram, Haryana, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
     "title": "College Intern - Technical",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "HP",
+    "company_slug": "hp",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "UNI4993-1",
+    "first_seen": "2026-12-25T12:40:17.962518Z",
+    "id": "workday:hp:UNI4993-1",
+    "is_remote": false,
+    "last_seen": "2026-12-25",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "College Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1"
   },
   {
     "category": "data_ml",
@@ -6483,7 +6505,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "Hyderabad"
     ],
@@ -6513,7 +6535,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "Hyderabad"
     ],
@@ -6543,7 +6565,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "Hyderabad"
     ],
@@ -6573,7 +6595,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "Hyderabad"
     ],
@@ -6603,7 +6625,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "Hyderabad"
     ],
