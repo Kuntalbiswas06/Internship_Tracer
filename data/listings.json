@@ -1937,7 +1937,7 @@
     "first_seen": "2026-11-30T14:33:31.141712Z",
     "id": "oracle_hcm:american-express:26017162",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -2047,7 +2047,7 @@
     "first_seen": "2026-12-23T14:16:51.553470Z",
     "id": "oracle_hcm:american-express:26018265",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -6505,7 +6505,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "locations": [
       "Hyderabad"
     ],
@@ -6535,7 +6535,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "locations": [
       "Hyderabad"
     ],
@@ -6565,7 +6565,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "locations": [
       "Hyderabad"
     ],
@@ -6595,7 +6595,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "locations": [
       "Hyderabad"
     ],
@@ -6625,7 +6625,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "locations": [
       "Hyderabad"
     ],
@@ -6730,7 +6730,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "locations": [
       "India, Bengaluru"
     ],
