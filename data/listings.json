@@ -5948,7 +5948,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-26T23:44:52.065135Z",
     "company": "HP",
     "company_slug": "hp",
     "date_posted": "2026-12-17",
@@ -5972,10 +5972,10 @@
       "Pune, Maharashtra, India",
       "Gurugram, Haryana, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "College Intern - Technical",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
   },
@@ -5990,7 +5990,7 @@
     "first_seen": "2026-12-25T12:40:17.962518Z",
     "id": "workday:hp:UNI4993-1",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
@@ -7315,7 +7315,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-11-28T10:49:17.023983Z",
+    "closed_at": null,
     "company": "S&P Global",
     "company_slug": "sp-global",
     "date_posted": null,
@@ -7332,14 +7332,14 @@
     "first_seen": "2026-11-17T18:40:47.574810Z",
     "id": "workday:sp-global:332883-1",
     "is_remote": false,
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-26",
     "locations": [
       "Ahmedabad, Gujarat"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Apprentice, Insurance Client Services",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Insurance-Client-Services_332883-1"
   },
@@ -7394,6 +7394,51 @@
     "status": "closed",
     "title": "Apprentice, Capital Markets Client Support",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Capital-Markets-Client-Support_333054-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": "2026-12-22",
+    "enrichment": null,
+    "external_id": "333657-1",
+    "first_seen": "2026-12-26T23:44:52.065135Z",
+    "id": "workday:sp-global:333657-1",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Gurugram, Haryana",
+      "IN - AHMEDABAD"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice_333657-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "333898-2",
+    "first_seen": "2026-12-26T23:44:52.065135Z",
+    "id": "workday:sp-global:333898-2",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Ahmedabad, Gujarat"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice, Data Research",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Data-Research_333898-2"
   },
   {
     "category": "other",
@@ -8115,7 +8160,7 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
