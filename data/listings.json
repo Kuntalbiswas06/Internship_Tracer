@@ -1941,7 +1941,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -7503,7 +7503,7 @@
     "first_seen": "2026-12-09T02:03:32.133502Z",
     "id": "workday:target:R0000483032-1",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-27",
     "locations": [
       "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
       "Bangalore,India"
@@ -7526,7 +7526,7 @@
     "first_seen": "2026-12-09T02:03:32.133502Z",
     "id": "workday:target:R0000483035",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-27",
     "locations": [
       "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
       "Bangalore,India"
@@ -8147,7 +8147,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-27T21:21:02.459760Z",
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -8160,10 +8160,10 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Intern_JR104436"
   }
