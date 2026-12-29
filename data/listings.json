@@ -664,7 +664,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "eightfold:eaton:687239705382",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -1563,7 +1563,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-29T09:55:55.969418Z",
     "company": "Mindtickle",
     "company_slug": "mindtickle",
     "date_posted": "2026-12-20",
@@ -1576,10 +1576,10 @@
     "locations": [
       "Pune, Maharashtra"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "lever",
-    "status": "open",
+    "status": "closed",
     "title": "Software Development Engineer -Intern",
     "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb"
   },
@@ -2953,7 +2953,7 @@
   },
   {
     "category": "hardware",
-    "closed_at": null,
+    "closed_at": "2026-12-29T09:55:55.969418Z",
     "company": "Analog Devices",
     "company_slug": "analog-devices",
     "date_posted": null,
@@ -2966,10 +2966,10 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Embedded Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123"
   },
@@ -5543,7 +5543,7 @@
     "locations": [
       "IND19-01-Bengaluru-EPIP 122 (Phase II)"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -5775,7 +5775,7 @@
     "locations": [
       "IND19-01-Bengaluru-EPIP 122 (Phase II)"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6001,7 +6001,7 @@
     "first_seen": "2026-12-23T06:36:49.181174Z",
     "id": "workday:guidewire:15569",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-29",
     "locations": [
       "India - Bangalore"
     ],
@@ -6571,7 +6571,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Hyderabad"
     ],
@@ -6601,7 +6601,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Hyderabad"
     ],
@@ -6631,7 +6631,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Hyderabad"
     ],
@@ -6661,7 +6661,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Hyderabad"
     ],
@@ -6691,7 +6691,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Hyderabad"
     ],
@@ -6796,7 +6796,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "India, Bengaluru"
     ],
@@ -7177,7 +7177,7 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -7547,7 +7547,7 @@
     "first_seen": "2026-12-16T15:16:25.996308Z",
     "id": "workday:stryker:R578272",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-29",
     "locations": [
       "Gurugram, India"
     ],
