@@ -3040,7 +3040,7 @@
     "locations": [
       "BANGALORE"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6766,7 +6766,7 @@
     "first_seen": "2026-12-21T18:15:07.153506Z",
     "id": "workday:motorola-solutions:R71591",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Bangalore, India"
     ],
@@ -6779,7 +6779,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-29T22:52:46.829359Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -6792,10 +6792,10 @@
     "locations": [
       "Bangalore, India (ZIN114)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "AI Native Experience Design Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
   },
@@ -7186,7 +7186,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-29T22:52:46.829359Z",
     "company": "Salesforce",
     "company_slug": "salesforce",
     "date_posted": null,
@@ -7199,10 +7199,10 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Summer 2027 Intern- Technical Support",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
   },
