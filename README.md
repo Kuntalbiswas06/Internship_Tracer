@@ -1,5 +1,5 @@
 <!-- LISTINGS:START -->
-**77 open internships** across 31 companies · Last updated: 2026-12-31 (IST)
+**76 open internships** across 30 companies · Last updated: 2026-12-31 (IST)
 
 ### Software Engineering (22)
 
@@ -74,7 +74,7 @@
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 45d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 56d |
 
-### Other (34)
+### Other (33)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -90,7 +90,6 @@
 | Microsoft<br><sub>Big Tech</sub> | AV Producer INTERN | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114754) | 10d |
 | Motorola Solutions<br><sub>Big Tech</sub> | Industrial Design Intern | Bangalore, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | 10d |
 | Paytm<br><sub>Fintech</sub> | Intern - Business Growth(Broking) - Paytm Money | Mumbai, Maharashtra; Bangalore, Karnataka | — | — | — | [Apply](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) | 13d |
-| Cadence<br><sub>Semiconductor</sub> | Intern-CST | BANGALORE | — | — | — | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629) | 14d |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272) | 15d |
 | Target<br><sub>Consumer</sub> | Apprentice - Retail Ops | L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India | — | — | — | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035) | 24d |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns | Pune - Business Bay | — | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns_R0455625) | 31d |
