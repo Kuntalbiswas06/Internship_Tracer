@@ -1081,7 +1081,7 @@
     "locations": [
       "Bangalore, Karnataka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -1104,7 +1104,7 @@
       "Bangalore, Karnataka, India",
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -1165,7 +1165,7 @@
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "eightfold",
     "status": "open",
@@ -2280,7 +2280,7 @@
     "locations": [
       "Gurugram, HARYANA, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "smartrecruiters",
     "status": "open",
@@ -7613,7 +7613,7 @@
     "first_seen": "2026-12-16T15:16:25.996308Z",
     "id": "workday:stryker:R578272",
     "is_remote": false,
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "locations": [
       "Gurugram, India"
     ],
