@@ -1081,7 +1081,7 @@
     "locations": [
       "Bangalore, Karnataka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -1104,7 +1104,7 @@
       "Bangalore, Karnataka, India",
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -2280,7 +2280,7 @@
     "locations": [
       "Gurugram, HARYANA, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "smartrecruiters",
     "status": "open",
@@ -4615,6 +4615,28 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Cigna",
+    "company_slug": "cigna",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "26013786",
+    "first_seen": "2026-12-31T14:16:15.129753Z",
+    "id": "workday:cigna:26013786",
+    "is_remote": false,
+    "last_seen": "2026-12-31",
+    "locations": [
+      "Hyderabad, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "User Experience Design -Co-Op/Intern (Non-US Only)- HIH",
+    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/User-Experience-Design--Co-Op-Intern--Non-US-Only---HIH_26013786"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-09T15:10:41.939154Z",
     "company": "Cigna",
     "company_slug": "cigna",
@@ -4720,7 +4742,7 @@
     "first_seen": "2026-12-29T17:51:07.772897Z",
     "id": "workday:cigna:26013795",
     "is_remote": false,
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "locations": [
       "Hyderabad, India"
     ],
@@ -6766,7 +6788,7 @@
     "first_seen": "2026-12-21T18:15:07.153506Z",
     "id": "workday:motorola-solutions:R71591",
     "is_remote": false,
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "locations": [
       "Bangalore, India"
     ],
