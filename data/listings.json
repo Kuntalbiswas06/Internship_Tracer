@@ -4624,7 +4624,7 @@
     "first_seen": "2026-12-31T14:16:15.129753Z",
     "id": "workday:cigna:26013786",
     "is_remote": false,
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "locations": [
       "Hyderabad, India"
     ],
@@ -4746,7 +4746,7 @@
     "locations": [
       "Hyderabad, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
