@@ -2,10 +2,13 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**228 closed** · Last updated: 2027-01-01 (IST)
+**231 closed** · Last updated: 2027-01-01 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Ixigo<br><sub>Startup</sub> | Product Analyst - Intern | Gurugram, HARYANA, India | — | — | — | [Apply](https://jobs.smartrecruiters.com/ixigo/744000169097389) | 2026-12-28 | 2027-01-01 |
+| PayPal<br><sub>Fintech</sub> | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | — | — | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 2026-12-30 | 2027-01-01 |
+| PayPal<br><sub>Fintech</sub> | Machine Learning, AI Intern | Bangalore, Karnataka, India; Chennai, Tamil Nadu, India | — | — | — | [Apply](https://paypal.eightfold.ai/careers/job/274924213809) | 2026-12-30 | 2027-01-01 |
 | Cadence<br><sub>Semiconductor</sub> | Intern-CST | BANGALORE | — | — | — | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629) | 2026-12-17 | 2026-12-31 |
 | PayPal<br><sub>Fintech</sub> | Data Science Intern | Chennai, Tamil Nadu, India | — | — | — | [Apply](https://paypal.eightfold.ai/careers/job/274924005687) | 2026-12-30 | 2026-12-31 |
 | GE HealthCare<br><sub>Industrial</sub> | Research Intern - AI<br><sub>🎓 PhD in Computer Science / Data Sciences / AI</sub> | IND19-01-Bengaluru-EPIP 122 (Phase II) | — | — | — | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1) | 2026-11-05 | 2026-12-30 |
